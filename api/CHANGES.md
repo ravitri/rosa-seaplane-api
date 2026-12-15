@@ -1,5 +1,10 @@
 # Changes
 
+## 0.1.33 Dec 15 2026
+
+
+
+
 ## 0.1.32 Dec 14 2026
 
 - ROSAENG-65209 | feat: expose list role policy mapping
